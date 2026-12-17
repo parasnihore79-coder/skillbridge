@@ -1,0 +1,60 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background-color: #f8fafc;
+    color: #0f172a;
+}
+
+/* Smooth Tab Transitions */
+.module-section {
+    display: none;
+    animation: fadeIn 0.22s ease-in-out;
+}
+
+.module-section.active {
+    display: block;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(6px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Sidebar Active Link */
+.nav-btn.active {
+    background: linear-gradient(90deg, #eff6ff 0%, #ffffff 100%);
+    color: #2563eb;
+    border-right: 3px solid #2563eb;
+    font-weight: 600;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 6px;
+}
+::-webkit-scrollbar-thumb {
+    background: #cbd5e1;
+    border-radius: 10px;
+}
+
+/* Clean Single-Column ATS Print Layout for Module 11 */
+@media print {
+    body {
+        background: #ffffff !important;
+        overflow: visible !important;
+        height: auto !important;
+    }
+    #app-sidebar,
+    #app-topbar,
+    #rb-editor-panel {
+        display: none !important;
+    }
+    #resume-preview-sheet {
+        border: none !important;
+        box-shadow: none !important;
+        padding: 0 !important;
+        width: 100% !important;
+        max-width: 100% !important;
+    }
+}
